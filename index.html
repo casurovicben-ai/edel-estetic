@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edel Estetic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Edel</h1>
+    <nav>
+      <a href="#services">Dienstleistungen</a>
+      <a href="#booking">Termin buchen</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Willkommen bei Edel Estetic</h2>
+    <p>Professionelle Nageldesigns, Lashes, Augenbrauen zupfen & Lashlifting</p>
+  </section>
+
+  <!-- Dienstleistungen -->
+  <section class="services" id="services">
+    <div class="service">
+      <h3>Nageldesign</h3>
+      <p>Elegante und kreative Designs für jeden Anlass. Gel, Acryl oder Natur.</p>
+    </div>
+    <div class="service">
+      <h3>Lashes</h3>
+      <p>Dichte, lange Wimpern für einen atemberaubenden Augenaufschlag.</p>
+    </div>
+    <div class="service">
+      <h3>Augenbrauen zupfen</h3>
+      <p>Perfekte, natürliche Form für deine Augenbrauen.</p>
+    </div>
+    <div class="service">
+      <h3>Lashlifting</h3>
+      <p>Natürliche Wimpern werden geliftet und geschwungen für maximale Wirkung.</p>
+    </div>
+  </section>
+
+  <!-- Terminformular -->
+  <section class="booking" id="booking">
+    <h2>Termin buchen</h2>
+    <form action="https://formspree.io/f/mqawgonz" method="POST">
+      <input type="text" name="name" placeholder="Dein Name" required>
+      <input type="email" name="email" placeholder="Deine E-Mail" required>
+      <input type="tel" name="tel" placeholder="Telefonnummer" required>
+      <select name="service" required>
+        <option value="">Dienstleistung auswählen</option>
+        <option value="nageldesign">Nageldesign</option>
+        <option value="lashes">Lashes</option>
+        <option value="augenbrauen">Augenbrauen zupfen</option>
+        <option value="lashlifting">Lashlifting</option>
+      </select>
+      <input type="date" name="date" required>
+      <textarea name="message" placeholder="Weitere Informationen" rows="4"></textarea>
+      <button type="submit">Termin buchen</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer id="kontakt">
+    <p>&copy; 2025 Edel Estetic | Telefon: +49 171 3247812 | E-Mail: <a href="mailto:ben.casurovic@gmx.de">ben.casurovic@gmx.de</a></p>
+  </footer>
+
+</body>
+</html>
